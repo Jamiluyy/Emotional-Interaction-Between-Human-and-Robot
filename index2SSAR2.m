@@ -1,0 +1,11 @@
+function S = index2SSAR2(i)
+S(1) = rem(floor2(i,192*4),2);
+S(2) = rem(floor2(i,2*192),2);
+S(3) = rem(floor2(i,192),2);
+S(4) = rem(floor2(i,96),2);
+S(5) = rem(floor2(i,48),2);
+S(6) = rem(floor2(i,24),2);
+S(7) = rem(floor2(i,12),2);
+S(8) = rem(floor2(i,6),2);
+S(9) = rem(floor2(i,3),2);
+S(10) = rem(floor2(i,1),3);
